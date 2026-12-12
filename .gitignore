@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+Thumbs.db
+showcase-output/
+tmp/
+.tsconfig.check.tmp.json
+*.tgz
+.npmrc
+.env
+.env.*
+.pi/
+/项目文档.txt

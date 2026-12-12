@@ -1,0 +1,68 @@
+{
+  "name": "pi-ppt-studio",
+  "version": "1.0.0",
+  "description": "供 AI 创作、存储、使用 PPT 模板并全面美化 PPT 的 Pi 插件包",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asus0827/pi-ppt-studio.git"
+  },
+  "homepage": "https://github.com/asus0827/pi-ppt-studio#readme",
+  "bugs": {
+    "url": "https://github.com/asus0827/pi-ppt-studio/issues"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "files": [
+    "extensions/**/*.ts",
+    "src/**/*.ts",
+    "skills/**/*.md",
+    "prompts/*.md",
+    "docs/USER_MANUAL.md",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "ppt",
+    "pptx",
+    "presentation",
+    "templates",
+    "slides",
+    "design"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/index.ts"
+    ],
+    "skills": [
+      "./skills"
+    ],
+    "prompts": [
+      "./prompts/*.md"
+    ],
+    "changelogPath": "./CHANGELOG.md"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/ppt-studio.test.ts",
+    "typecheck": "node scripts/typecheck.mjs",
+    "demo": "node --experimental-strip-types scripts/generate-showcase.ts"
+  },
+  "dependencies": {
+    "jszip": "^3.10.2",
+    "pptxgenjs": "^4.0.1"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.19",
+    "typescript": "^5.9.3"
+  }
+}
